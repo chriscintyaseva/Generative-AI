@@ -1,0 +1,22 @@
+{
+    "summary": {
+        "faithfulness": 1.0,
+        "answer_relevance": 0.5,
+        "hallucination": 1.0,
+        "n": 2
+    },
+    "results": [
+        {
+            "question": "What is Python?",
+            "faithfulness": 1.0,
+            "answer_relevance": 0.6667,
+            "hallucination": 1.0
+        },
+        {
+            "question": "What is RAG?",
+            "faithfulness": 1.0,
+            "answer_relevance": 0.3333,
+            "hallucination": 1.0
+        }
+    ]
+}
